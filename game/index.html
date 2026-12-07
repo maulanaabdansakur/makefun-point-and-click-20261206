@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper's Last Tide</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main id="stage" aria-label="The Lantern Keeper's Last Tide, a point and click adventure">
+  <header>
+    <div>
+      <h1>The Lantern Keeper&rsquo;s Last Tide</h1>
+      <p id="objective">Objective: relight the harbour lamp before the storm reaches the boats.</p>
+    </div>
+    <nav aria-label="Game tools">
+      <button id="hintBtn" type="button">Hint</button>
+      <button id="soundBtn" type="button">Sound: off</button>
+      <button id="restartBtn" type="button">Restart</button>
+    </nav>
+  </header>
+
+  <section id="sceneWrap">
+    <canvas id="scene" width="1280" height="620" aria-label="Painted adventure scene. Click a labelled hotspot, or press Tab to cycle hotspots and Enter to use one."></canvas>
+    <div id="sceneName">Saltmarsh Harbour</div>
+    <div id="toast" role="status"></div>
+  </section>
+
+  <section id="panel">
+    <div id="dialogue" aria-live="polite">
+      <strong id="speaker">Mira</strong>
+      <span id="line">The lamp went out at dusk. If I hurry, the fishing boats will still find home.</span>
+    </div>
+    <div id="verbs" role="group" aria-label="Verbs">
+      <button data-verb="look" class="verb active" type="button">Look</button>
+      <button data-verb="take" class="verb" type="button">Take</button>
+      <button data-verb="use" class="verb" type="button">Use</button>
+      <button data-verb="talk" class="verb" type="button">Talk</button>
+    </div>
+    <div id="inventory" aria-label="Inventory"></div>
+  </section>
+  <p id="help">Click a glowing hotspot &middot; choose a verb, or select an inventory item then click where it belongs &middot; Tab + Enter works too</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
